@@ -67,7 +67,6 @@ Unknown routes display a not-found screen. The header and footer are shared acro
 ```text
 .
 ├── index.html
-├── public/
 ├── src/
 │   ├── assets/                 Local logo and hotel images
 │   ├── components/             Shared page and interface components
